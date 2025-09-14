@@ -1,0 +1,48 @@
+h1{
+    color : teal;
+}
+table{
+    border-collapse: collapse;
+    border : 2px solid black;
+}
+tr{
+    border : 2px solid black;
+}
+td ,th{
+    border : 2px solid black;
+    padding : 10px;
+    text-align: left;
+}
+.btn-submit{
+    margin-top: 10px;
+    padding: 12px 16px;
+    border-radius : 10px;
+    border : none;
+    cursor : pointer;
+    background-color : whitesmoke;
+    color : #008080;
+    font-weight: bold;
+    font-size : 16px;
+}
+.btn-submit:hover{
+    background-color : #008080;
+    color : whitesmoke;
+}
+label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Input */
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 25%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+}
